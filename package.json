@@ -1,0 +1,12 @@
+{
+  "name": "weather-agent",
+  "private": true,
+  "scripts": {
+    "install:all": "npm.cmd install && npm.cmd --prefix server install && npm.cmd --prefix client install",
+    "dev": "concurrently \"npm.cmd --prefix server run dev\" \"npm.cmd --prefix client run dev\"",
+    "build": "npm.cmd --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
